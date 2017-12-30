@@ -1,4 +1,4 @@
-
+[source,js]
 ----
 var myElement = document.getElementById("intro");
 ----
