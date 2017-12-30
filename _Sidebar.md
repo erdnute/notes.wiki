@@ -1,3 +1,3 @@
 Sidebar
-* a
-* b
+* [Go]
+* [JavaScript]
