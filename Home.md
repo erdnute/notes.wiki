@@ -1,1 +1,2 @@
-oh, ein wiki..
+* [[Go]]
+* [[JavaScript]]
