@@ -1,11 +1,7 @@
-`
-package main
+    package main
+    import "fmt"
 
-import "fmt"
-
-func main() {
-	fmt.Println("Hallo Welt")
-	fmt.Println("ende")
-}
-
-`
+    func main() {
+    	fmt.Println("Hallo Welt")
+    	fmt.Println("ende")
+    }
